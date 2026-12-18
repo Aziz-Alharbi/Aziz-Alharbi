@@ -11,7 +11,7 @@ Software engineer in Riyadh, Saudi Arabia. I build Java backend services and Rea
 | [Phantom](https://github.com/Aziz-Alharbi/Phantom) | My final-year project. Hotel bookings, staff tasks and subscription payments with Spring Boot, React and MySQL. |
 | [Contacts API](https://github.com/Aziz-Alharbi/contacts-api/tree/main) | A personal Quarkus project with contact management, Keycloak authorization and asynchronous reporting. |
 | [Motor](https://github.com/Aziz-Alharbi/Motor) | A team project. I worked on vehicle management and maintenance cost reporting. |
-| [Physical therapy API](https://github.com/Aziz-Alharbi/Campstone-3) | My contributions included doctor scheduling, booking and reports. |
+| [Physical therapy API](https://github.com/Aziz-Alharbi/physical-therapy-api) | My contributions included doctor scheduling, booking and reports. |
 | [TutorBridge](https://github.com/Aziz-Alharbi/Capstone2) | A Spring Boot API for tutoring sessions, payments and two-way ratings. |
 | [Store API](https://github.com/Aziz-Alharbi/E-commerce-website) | Two implementations of a store backend, from in-memory collections to JPA persistence. |
 
